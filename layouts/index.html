@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <section class="intro">
+    <h1>{{ .Site.Title }}</h1>
+    {{ with .Site.Params.description }}<p class="tagline">{{ . }}</p>{{ end }}
+  </section>
+  <section class="post-list">
+    <h2>Latest posts</h2>
+    <ul>
+      {{ range (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        {{ with .Summary }}<p>{{ . | plainify | truncate 160 }}</p>{{ end }}
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+{{ end }}

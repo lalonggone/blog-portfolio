@@ -1,0 +1,26 @@
+baseURL = "https://blog.longgone.dev/"
+locale = "en-us"
+title = "Laura's Tech Blog"
+# Show draft posts locally with: hugo server -D
+
+[params]
+  description = "Notes on Linux, self-hosting, and figuring things out from first principles."
+  author = "Laura"
+
+# Google Analytics (GA4). Paste your Measurement ID (G-XXXXXXXXXX) to enable.
+# Only fires on a real "hugo" build, never during local "hugo server" preview.
+[services.googleAnalytics]
+  ID = ""
+
+[markup.highlight]
+  noClasses = false      # emit CSS classes so the theme controls code colors
+  tabWidth = 2
+
+[[menu.main]]
+  name = "Posts"
+  pageRef = "/posts"
+  weight = 10
+[[menu.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 20
