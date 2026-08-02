@@ -17,10 +17,14 @@ title = "Laura's Tech Blog"
   tabWidth = 2
 
 [[menu.main]]
+  name = "Projects"
+  pageRef = "/projects"
+  weight = 10
+[[menu.main]]
   name = "Posts"
   pageRef = "/posts"
-  weight = 10
+  weight = 20
 [[menu.main]]
   name = "About"
   pageRef = "/about"
-  weight = 20
+  weight = 30
