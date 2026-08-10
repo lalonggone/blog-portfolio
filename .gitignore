@@ -6,3 +6,9 @@
 # OS / editor cruft
 .DS_Store
 *.swp
+
+# Nextcloud sync client state
+.nextcloudsync.log
+.sync_*.db
+.sync_*.db-shm
+.sync_*.db-wal

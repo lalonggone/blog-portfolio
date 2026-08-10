@@ -1,0 +1,47 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+
+  {{ $labels := dict "ongoing" "Ongoing" "completed" "Completed" "dormant" "Dormant" }}
+  {{ $order := slice "ongoing" "completed" "dormant" }}
+
+  <ul class="status-key">
+    {{ range $order }}
+      <li><span class="dot dot-{{ . }}"></span><span class="key-label">{{ index $labels . }}</span></li>
+    {{ end }}
+  </ul>
+
+  {{ $groups := slice
+    (dict "key" "personal" "heading" "Personal Work")
+    (dict "key" "client"   "heading" "Client Work")
+  }}
+
+  {{ range $groups }}
+    {{ $g := . }}
+    {{ $pages := where $.Pages "Params.work_type" $g.key }}
+    {{ with $pages }}
+      <section class="project-group">
+        <h2>{{ $g.heading }}</h2>
+        <ul class="project-list">
+          {{ range .ByWeight }}
+          {{ $p := . }}
+          <li>
+            <div class="project-title-row">
+              <a class="project-title" href="{{ .RelPermalink }}">{{ with .Params.status }}<span class="dot dot-{{ . }}" title="{{ index $labels . | default . }}"></span>{{ end }}{{ .Title }}</a>
+              {{ with .Params.live_url }}
+                <a class="project-live" href="{{ . }}" rel="noopener">Visit live site &rarr;</a>
+              {{ end }}
+            </div>
+            {{ with .Params.category }}<span class="project-category">{{ . }}</span>{{ end }}
+            {{ with .Params.start_date }}
+              {{ $end := $p.Params.end_date | default "Present" }}
+              <span class="project-dates">{{ . }}{{ if ne . $end }} &ndash; {{ $end }}{{ end }}</span>
+            {{ end }}
+            {{ with .Summary }}<p>{{ . | plainify | truncate 160 }}</p>{{ end }}
+          </li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+  {{ end }}
+{{ end }}

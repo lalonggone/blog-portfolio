@@ -1,18 +1,23 @@
 {{ define "main" }}
-  <section class="intro">
-    <h1>{{ .Site.Title }}</h1>
-    {{ with .Site.Params.description }}<p class="tagline">{{ . }}</p>{{ end }}
+  <section class="home-hero">
+    <h1>Hey, I'm Laura <span class="wave">👋</span></h1>
+
+    <p class="home-tagline">Welcome to my little corner of the web.</p>
+
+    <p class="home-blurb">I build websites for people, non-profits and businesses. Im also dabbling in the world of self-hosting and running infrastructure. Tinkering with hardware is cool, too. This space is dedicated to documenting the journey and showing of some of the work I've done.</p>
+
+    <nav class="home-links">
+      <a href="{{ "/posts/" | relURL }}">Read the blog</a>
+      <a href="{{ "/portfolio/" | relURL }}">See my work</a>
+      <a href="{{ "/about/" | relURL }}">Who's this?</a>
+    </nav>
+
+    <p class="home-now"><strong>Currently excited about:</strong> Meshtastic/LoRa radio, network atrchitecture models, and my new Framework 13 with blank keycaps (yes, I'm relearning to how to type).</p>
+
   </section>
-  <section class="post-list">
-    <h2>Latest posts</h2>
-    <ul>
-      {{ range (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
-      <li>
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
-        {{ with .Summary }}<p>{{ . | plainify | truncate 160 }}</p>{{ end }}
-      </li>
-      {{ end }}
-    </ul>
+
+  <section class="home-contact">
+    <h2>Let's talk</h2>
+    <p>Do you have a website that's annoying to edit and painfully slow? Do you need one built from scratch? Not even sure where to start? Hit me up! If tell me what you're trying to do, I'll do my best to help you figure out the rest. And if you just want to collaborate on something cool or weird, or trade notes on any of this -- <a href="mailto:laura@longgone.dev">get in touch.</a></p>
   </section>
 {{ end }}

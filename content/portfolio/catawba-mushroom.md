@@ -2,13 +2,15 @@
 title: "Catawba Mushroom Partners"
 date: 2026-05-20
 weight: 4
+work_type: "client"
+status: "completed"
 category: "WordPress Design & Development"
 location: "North Carolina, contract via Ouzel Software"
 tech_stack: "WordPress, Block Theme, PHP, Custom CSS"
+live_url: "https://catawbamushroom.com/"
+start_date: "2025"
+end_date: "2025"
 ---
-
-**Category:** WordPress Design & Development &middot; **Location:** North Carolina, contract via Ouzel Software
-**Stack:** WordPress, Block Theme, PHP, Custom CSS
 
 Catawba Mushroom Partners is a small mushroom farm in North Carolina that needed a
 cleaner, faster, more professional web presence. The existing site was cluttered

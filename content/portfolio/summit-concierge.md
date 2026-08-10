@@ -1,14 +1,16 @@
 ---
 title: "Summit Concierge"
 date: 2026-05-20
-weight: 2
+weight: 3
+work_type: "client"
+status: "completed"
 category: "ClassicPress / Custom Theme"
 location: "Colorado, contract via Ouzel Software"
 tech_stack: "ClassicPress, PHP, CSS, Docker Compose, GitLab"
+live_url: "https://snowmobiledenver.com/"
+start_date: "2025"
+end_date: "2026"
 ---
-
-**Category:** ClassicPress / Custom Theme &middot; **Location:** Colorado, contract via Ouzel Software
-**Stack:** ClassicPress, PHP, CSS, Docker Compose, GitLab
 
 Summit Concierge is a snowmobile touring company operating across Colorado's ski
 corridor. The project involved building separate websites for six locations

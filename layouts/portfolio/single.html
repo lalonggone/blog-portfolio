@@ -1,0 +1,42 @@
+{{ define "main" }}
+  {{ $labels := dict "ongoing" "Ongoing" "completed" "Completed" "dormant" "Dormant" }}
+  <article class="project">
+    <header class="project-header">
+      <h1>{{ .Title }}</h1>
+      <p class="project-meta">
+        {{ with .Params.category }}<span>{{ . }}</span>{{ end }}
+        {{ with .Params.location }} &middot; <span>{{ . }}</span>{{ end }}
+      </p>
+      {{ with .Params.tech_stack }}<p class="project-stack">{{ . }}</p>{{ end }}
+      <p class="project-timing">
+        {{ with .Params.start_date }}
+          {{ $end := $.Params.end_date | default "Present" }}
+          <span class="project-dates">{{ . }}{{ if ne . $end }} &ndash; {{ $end }}{{ end }}</span>
+        {{ end }}
+        {{ with .Params.status }}<span class="status status-{{ . }}">{{ index $labels . | default . }}</span>{{ end }}
+      </p>
+      {{ with .Params.live_url }}
+        <p><a class="project-live" href="{{ . }}" rel="noopener">Visit live site &rarr;</a></p>
+      {{ end }}
+    </header>
+    <div class="post-content project-content">
+      {{ .Content }}
+    </div>
+    {{ with .Params.updates }}
+      <section class="project-timeline">
+        <h2>Timeline</h2>
+        <ol class="timeline">
+          {{ range . }}
+          <li>
+            <span class="timeline-date">{{ .date }}</span>
+            <div class="timeline-body">
+              {{ with .title }}<strong>{{ . }}</strong>{{ end }}
+              {{ with .note }}<p>{{ . }}</p>{{ end }}
+            </div>
+          </li>
+          {{ end }}
+        </ol>
+      </section>
+    {{ end }}
+  </article>
+{{ end }}

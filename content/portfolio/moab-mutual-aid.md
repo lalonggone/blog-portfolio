@@ -1,14 +1,16 @@
 ---
 title: "Moab Mutual Aid"
 date: 2026-05-20
-weight: 3
+weight: 8
+work_type: "personal"
+status: "dormant"
 category: "WordPress + Plugin Development"
 location: "Moab, UT"
 tech_stack: "WordPress, PHP, Discord API, Block Theme, CSS"
+live_url: "https://moabmutualaid.org/"
+start_date: "2024"
+end_date: "2025"
 ---
-
-**Category:** WordPress + Plugin Development &middot; **Location:** Moab, UT
-**Stack:** WordPress, PHP, Discord API, Block Theme, CSS
 
 Moab Mutual Aid is a grassroots community organization that needed a simple,
 welcoming web presence and a way to surface their events, which are organized and

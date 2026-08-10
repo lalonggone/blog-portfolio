@@ -2,14 +2,21 @@
 title: "Kane Creek Development Watch"
 date: 2026-05-20
 weight: 5
+work_type: "personal"
+status: "ongoing"
 category: "WordPress Maintenance"
-location: "Moab, UT, volunteer"
+location: "Moab, UT"
 tech_stack: "WordPress, Divi, Zeffy"
-live_url: "https://kanecreekwatch.org"
+live_url: "https://kanecreekwatch.org/"
+start_date: "2024"
+updates:
+  - date: "Aug 2026"
+    title: "Full overhaul in progress"
+    note: "Rebuilding the site from the ground up with a new design and structure, targeted to launch at the end of the month."
+  - date: "2024"
+    title: "Took over ongoing maintenance"
+    note: "The original site was built on Divi by a volunteer; I stepped in to manage content, layouts, messaging, and fundraising forms as the campaign grew."
 ---
-
-**Category:** WordPress Maintenance &middot; **Location:** Moab, UT, volunteer
-**Stack:** WordPress, Divi, Zeffy &middot; **Live:** [kanecreekwatch.org](https://kanecreekwatch.org)
 
 Kane Creek Development Watch is a public-facing advocacy website supporting an
 active land-use campaign I co-founded in Grand County, Utah. I volunteer alongside

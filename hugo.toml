@@ -1,6 +1,6 @@
-baseURL = "https://blog.longgone.dev/"
+baseURL = "https://laura.longgone.dev/"
 locale = "en-us"
-title = "Laura's Tech Blog"
+title = "longgone.dev"
 # Show draft posts locally with: hugo server -D
 
 [params]
@@ -17,12 +17,12 @@ title = "Laura's Tech Blog"
   tabWidth = 2
 
 [[menu.main]]
-  name = "Projects"
-  pageRef = "/projects"
+  name = "Blog"
+  pageRef = "/posts"
   weight = 10
 [[menu.main]]
-  name = "Posts"
-  pageRef = "/posts"
+  name = "Portfolio"
+  pageRef = "/portfolio"
   weight = 20
 [[menu.main]]
   name = "About"

@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
   {{ with .Site.Params.description }}<meta name="description" content="{{ $.Description | default . }}">{{ end }}
-  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+  {{ with resources.Get "css/main.css" }}
+    {{ $css := . | fingerprint }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{ end }}
   {{ if hugo.IsProduction }}{{ template "_internal/google_analytics.html" . }}{{ end }}
 </head>
 <body>

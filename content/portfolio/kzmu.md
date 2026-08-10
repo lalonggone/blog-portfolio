@@ -2,13 +2,14 @@
 title: "KZMU Community Radio"
 date: 2026-05-20
 weight: 1
+work_type: "client"
+status: "ongoing"
 category: "WordPress Design & Development"
 location: "Moab, UT"
 tech_stack: "WordPress, SCF, PHP, Tailwind CSS, Alpine.js"
+live_url: "https://www.kzmu.org/"
+start_date: "2024"
 ---
-
-**Category:** WordPress Design & Development &middot; **Location:** Moab, UT
-**Stack:** WordPress, SCF, PHP, Tailwind CSS, Alpine.js
 
 KZMU is a community radio station in Moab, Utah, a local institution that's been
 on the air for decades, supporting live streaming, local programming, fundraising
