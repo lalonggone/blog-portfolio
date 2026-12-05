@@ -2,17 +2,21 @@
   <article class="post">
     <header class="post-header">
       <h1>{{ .Title }}</h1>
+      {{ if eq .Section "posts" }}
       <div class="post-meta">
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        {{ with .Params.author | default .Site.Params.author }} · By {{ . }}{{ end }}
         {{ with .ReadingTime }} · {{ . }} min read{{ end }}
         {{ if .Draft }} · <span class="draft-badge">DRAFT</span>{{ end }}
       </div>
       {{ with .Params.tags }}
       <ul class="tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
       {{ end }}
+      {{ end }}
     </header>
     <div class="post-content">
       {{ .Content }}
     </div>
+    {{ if eq .Section "posts" }}{{ partial "likes.html" . }}{{ end }}
   </article>
 {{ end }}

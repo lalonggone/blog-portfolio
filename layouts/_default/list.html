@@ -1,6 +1,9 @@
 {{ define "main" }}
   <h1>{{ .Title }}</h1>
   {{ .Content }}
+  {{ with .OutputFormats.Get "rss" }}
+  <p class="subscribe"><a href="{{ .RelPermalink }}">Subscribe via RSS</a> to get new posts in any feed reader, or in your inbox through a reader that forwards to email.</p>
+  {{ end }}
   <ul class="post-list">
     {{ range .Pages.ByDate.Reverse }}
     <li>

@@ -50,7 +50,9 @@ a:hover { text-decoration: underline; }
 .home-hero h1 { font-size: 2.5rem; line-height: 1.1; margin: 0 0 0.6rem; }
 .home-hero .wave { display: inline-block; }
 .home-tagline { font-size: 1.3rem; font-weight: 600; line-height: 1.35; margin: 0 0 1.4rem; }
-.home-blurb { font-size: 1.08rem; margin: 0 0 1.9rem; }
+.home-blurb { font-size: 1.08rem; margin: 0 0 1.5rem; }
+.home-offer { font-size: 1.05rem; margin: 0 0 1.9rem; padding-left: 1.2rem; }
+.home-offer li { margin: 0 0 0.5rem; padding-left: 0.2rem; }
 .home-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 2rem; }
 .home-links a {
   display: inline-flex; align-items: center; justify-content: center;
@@ -66,6 +68,35 @@ a:hover { text-decoration: underline; }
 }
 .home-now strong { color: var(--fg); }
 .home-contact { font-size: 1.05rem; }
+
+/* Home: services grid */
+.home-services { margin: 2.75rem 0 1rem; }
+.home-services > h2,
+.home-why > h2 {
+  font-size: 1.5rem; margin: 0 0 1.1rem;
+  padding-bottom: 0.4rem; border-bottom: 1px solid var(--border);
+}
+.service-grid {
+  display: grid; gap: 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+.service-card {
+  display: block; color: var(--fg);
+  border: 1px solid var(--border); border-radius: 10px;
+  padding: 1.1rem 1.15rem;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.service-card:hover {
+  text-decoration: none; border-color: var(--accent);
+  background: var(--code-bg);
+}
+.service-card h3 { margin: 0 0 0.4rem; font-size: 1.12rem; color: var(--accent); }
+.service-card p { margin: 0; font-size: 0.96rem; color: var(--muted); line-height: 1.55; }
+
+/* Home: why one person */
+.home-why { margin: 2.75rem 0; }
+.home-why ul { padding-left: 1.2rem; margin: 0; }
+.home-why li { margin: 0 0 0.7rem; padding-left: 0.2rem; }
 
 @media (prefers-reduced-motion: no-preference) {
   .home-hero .wave { animation: wave 1.8s ease-in-out 1; transform-origin: 70% 70%; }
@@ -90,6 +121,23 @@ a:hover { text-decoration: underline; }
 .draft-badge { color: #b35900; font-weight: 700; }
 .tags { list-style: none; padding: 0; margin: 0.75rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .tags li { font-size: 0.78rem; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0.1rem 0.6rem; }
+
+.subscribe { color: var(--muted); font-size: 0.95rem; margin: 0.4rem 0 1.75rem; }
+
+/* Blog post like button (plain, no bubble) */
+.post-likes {
+  margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);
+}
+.like-btn {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font: inherit; cursor: pointer; color: var(--muted);
+  background: none; border: none; padding: 0;
+  transition: color 0.15s ease;
+}
+.like-btn:hover { color: var(--fg); }
+.like-heart { font-size: 1.3rem; line-height: 1; color: inherit; }
+.like-btn.liked { color: #e0245e; cursor: default; }
+.like-count { font-variant-numeric: tabular-nums; }
 
 .post-content { margin-top: 2rem; }
 .post-content h2 { margin-top: 2.2rem; font-size: 1.45rem; }
@@ -217,5 +265,6 @@ pre code { background: none; padding: 0; font-size: 0.86rem; }
 
 .site-footer {
   margin-top: 4rem; padding: 2rem 0; border-top: 1px solid var(--border);
-  color: var(--muted); font-size: 0.85rem;
+  color: var(--muted); font-size: 0.85rem; text-align: center;
 }
+.site-footer p { margin: 0.35rem 0; }

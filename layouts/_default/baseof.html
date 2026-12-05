@@ -5,11 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
   {{ with .Site.Params.description }}<meta name="description" content="{{ $.Description | default . }}">{{ end }}
+  {{ range .AlternativeOutputFormats }}<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $.Site.Title }}">{{ end }}
   {{ with resources.Get "css/main.css" }}
     {{ $css := . | fingerprint }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}">
   {{ end }}
-  {{ if hugo.IsProduction }}{{ template "_internal/google_analytics.html" . }}{{ end }}
+  {{ if hugo.IsProduction }}
+    {{ template "_internal/google_analytics.html" . }}
+    {{ with .Site.Params.umami }}{{ if .id }}
+      <script defer src="{{ .src }}" data-website-id="{{ .id }}"></script>
+    {{ end }}{{ end }}
+  {{ end }}
 </head>
 <body>
   {{ partial "header.html" . }}

@@ -3,7 +3,7 @@ title: "Leaving Shared Hosting for My Own VPS"
 date: 2026-08-02
 draft: true
 tags: ["self-hosting", "vps", "nginx", "web-hosting"]
-summary: "Why I moved off shared hosting, and what running my own server actually takes."
+summary: "Why I moved off shared hosting, and what running my own server takes."
 ---
 
 *Premise: I got tired of renting a slice of someone else's box. Here's what running my own VPS costs in effort, what it buys in control, and how I host a stack of sites on one server.*

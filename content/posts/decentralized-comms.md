@@ -1,12 +1,12 @@
 ---
 title: "Decentralized Comms"
 date: 2026-07-12
-draft: true
+draft: false
 tags: ["xmpp", "rss", "decentralization", "self-hosting", "indieweb"]
 summary: "A short primer on the open protocols I use to communicate, and why I trust a standard over an app."
 ---
 
-I run my own infrastructure, and I have a soft spot for tools I can actually understand and control. Communication is no exception. Given the choice, I reach for open protocols over proprietary apps, for the same reason I like to debug from first principles: I would rather know how a thing works than hope the company behind it keeps behaving.
+I run my own infrastructure, and I have a soft spot for tools I can understand and control. Communication is no exception. Given the choice, I reach for open protocols over proprietary apps, for the same reason I like to debug from first principles. I would rather know how a thing works than hope the company behind it keeps behaving.
 
 So this is a short primer, not a sales pitch. What "decentralized communication" means, and the two protocols I lean on most, with enough to get you started.
 
@@ -19,7 +19,7 @@ You already use protocols like this. Two familiar cases make the distinction cle
 - **Email** is the classic one. Your Gmail can write to my self-hosted inbox without either of us thinking about it, because email is a protocol, not a company.
 - **SMS**, regular texting, is a protocol too. It is a telecom standard, which is why any phone on any carrier can text any other. It is interoperable, though it is run by the carriers rather than something you would host yourself.
 
-On the contraty:
+On the contrary:
 
 - **iMessage** is *not* an open protocol. It is Apple's private service, Apple devices only. The moment you text someone without an iPhone, iMessage cannot reach them, so your phone quietly falls back to SMS and the bubble turns green. That green bubble is a walled garden showing you its fence.
 
@@ -56,7 +56,6 @@ This blog's feed lives at [/index.xml](/index.xml), if you would like to follow 
 
 None of this requires you to sign up for a platform or hand an algorithm one more thing to chew on. If you want to reach me, you can, on your own terms:
 
-- **XMPP** (my preferred): [me@REPLACE-ME.org](xmpp:me@REPLACE-ME.org)
 - **Email**: [laura@longgone.dev](mailto:laura@longgone.dev)
 
 Say hello anytime.

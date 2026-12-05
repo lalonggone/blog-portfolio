@@ -1,7 +1,7 @@
 ---
 title: "Catawba Mushroom Partners"
 date: 2026-05-20
-weight: 4
+weight: 5
 work_type: "client"
 status: "completed"
 category: "WordPress Design & Development"

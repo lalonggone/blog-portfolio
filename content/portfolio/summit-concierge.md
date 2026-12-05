@@ -1,7 +1,7 @@
 ---
 title: "Summit Concierge"
 date: 2026-05-20
-weight: 3
+weight: 4
 work_type: "client"
 status: "completed"
 category: "ClassicPress / Custom Theme"

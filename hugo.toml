@@ -4,8 +4,13 @@ title = "longgone.dev"
 # Show draft posts locally with: hugo server -D
 
 [params]
-  description = "Notes on Linux, self-hosting, and figuring things out from first principles."
+  description = "Independent WordPress security, site care, and managed hosting. One person who knows your site, reads the logs, and answers fast."
   author = "Laura"
+
+# Umami analytics (self-hosted, cookieless). Only fires on a real "hugo" build, never during local preview.
+[params.umami]
+  src = "https://umami.longgone.dev/script.js"
+  id = "9e94dbb2-fd7d-42c0-9faf-765db9de58e9"
 
 # Google Analytics (GA4). Paste your Measurement ID (G-XXXXXXXXXX) to enable.
 # Only fires on a real "hugo" build, never during local "hugo server" preview.
@@ -17,13 +22,21 @@ title = "longgone.dev"
   tabWidth = 2
 
 [[menu.main]]
-  name = "Blog"
-  pageRef = "/posts"
+  name = "Security"
+  pageRef = "/security"
   weight = 10
+[[menu.main]]
+  name = "Care Plans"
+  pageRef = "/services"
+  weight = 15
 [[menu.main]]
   name = "Portfolio"
   pageRef = "/portfolio"
   weight = 20
+[[menu.main]]
+  name = "Blog"
+  pageRef = "/posts"
+  weight = 25
 [[menu.main]]
   name = "About"
   pageRef = "/about"

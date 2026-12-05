@@ -3,7 +3,7 @@ title: "Hugo Is Legit: A WordPress Dev's Take"
 date: 2026-08-02
 draft: false
 tags: ["hugo", "static-site", "web-dev", "wordpress", "self-hosting"]
-summary: "I've spent years in WordPress. I rebuilt my own site in Hugo, and honestly it lives rent free in my head now. Here's why static is worth your attention."
+summary: "I've spent years in WordPress. I rebuilt my own site in Hugo, and it lives rent free in my head now. Here's why static is worth your attention."
 ---
 
 WordPress powers most of the sites I build. I was NOT a fan at first, as a matter of fact I despised it. But if you're lucky enough to have a mentor like mine, they would push you to keep learning it and say “It pays the bills, and it's not going anywhere”. I didn't like to hear that, but a fact is a fact.
@@ -77,7 +77,7 @@ No plugins means no plugin vulnerabilities. There's no `wp-login` to brute force
 
 ## Tradeoffs.. There's always a tradeoff
 
-Static can't do dynamic on its own. Forms, comments, logins, shopping carts, anything that's different per user or updates live, all of that needs a server actually running code. For Hugo it's a feature, not a bug.
+Static can't do dynamic on its own. Forms, comments, logins, shopping carts, anything that's different per user or updates live, all of that needs a server running code. For Hugo it's a feature, not a bug.
 
 ## The verdict
 

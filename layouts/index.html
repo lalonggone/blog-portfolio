@@ -1,23 +1,50 @@
 {{ define "main" }}
   <section class="home-hero">
-    <h1>Hey, I'm Laura <span class="wave">👋</span></h1>
+    <h1>Independent WordPress security and site care</h1>
 
-    <p class="home-tagline">Welcome to my little corner of the web.</p>
+    <p class="home-tagline">I keep WordPress sites secure, fast, and looked after, and I host them on infrastructure I run myself. One person who knows your site, reads the logs, and answers fast.</p>
 
-    <p class="home-blurb">I build websites for people, non-profits and businesses. Im also dabbling in the world of self-hosting and running infrastructure. Tinkering with hardware is cool, too. This space is dedicated to documenting the journey and showing of some of the work I've done.</p>
+    <p class="home-blurb">New builds, rescues of sites that have gotten slow or been broken into, and ongoing care once they're live. When a site goes down or gets hacked, you reach the person who set it up and already knows how it's put together, with the server and the code both in view. No ticket queue, no two vendors pointing at each other.</p>
 
     <nav class="home-links">
-      <a href="{{ "/posts/" | relURL }}">Read the blog</a>
+      <a href="{{ "/security/" | relURL }}">Security &amp; incident response</a>
+      <a href="{{ "/services/" | relURL }}">Care plans &amp; hosting</a>
       <a href="{{ "/portfolio/" | relURL }}">See my work</a>
-      <a href="{{ "/about/" | relURL }}">Who's this?</a>
     </nav>
+  </section>
 
-    <p class="home-now"><strong>Currently excited about:</strong> Meshtastic/LoRa radio, network atrchitecture models, and my new Framework 13 with blank keycaps (yes, I'm relearning to how to type).</p>
+  <section class="home-services">
+    <h2>What I do</h2>
+    <div class="service-grid">
+      <a class="service-card" href="{{ "/security/" | relURL }}" data-umami-event="card-security">
+        <h3>Security &amp; incident response</h3>
+        <p>Hacked site cleaned at the root: every backdoor and rogue admin found, the way in traced and closed, a plain report of what happened. Ongoing hardening for sites that aren't on fire.</p>
+      </a>
+      <a class="service-card" href="{{ "/services/" | relURL }}" data-umami-event="card-care">
+        <h3>Care plans &amp; managed hosting</h3>
+        <p>Updates, off-site backups, monitoring, and a person to call. Host with me and the site lives on infrastructure I patch and watch, so there's one place the whole thing lives.</p>
+      </a>
+      <a class="service-card" href="{{ "/services/#seo" | relURL }}" data-umami-event="card-seo">
+        <h3>SEO &amp; GEO</h3>
+        <p>Technical SEO, local and schema markup, and Generative Engine Optimization: structuring your site so AI assistants cite it when someone asks for what you do.</p>
+      </a>
+    </div>
+  </section>
 
+  <section class="home-why">
+    <h2>Why one person who knows your site</h2>
+    <ul>
+      <li><strong>You reach the person who built it.</strong> When something breaks, the person who set up or migrated your site is the one who fixes it. No support queue, no getting caught up from nothing each time.</li>
+      <li><strong>One stack, one owner.</strong> I handle the hosting, the updates, the backups, and the security together. When the fix lives in server config or the access logs, I can see it, instead of relaying messages between a host and a security vendor.</li>
+      <li><strong>Security done at the root.</strong> Compromises get read out of the code and the logs, not matched against known-bad signatures and closed. The reinfection that shows up a month later is the part a scanner missed.</li>
+      <li><strong>Fast, direct response.</strong> You email me and you get me. Active hacks move to the front of the line. For everything else, you deal with someone who knows your site before you finish describing it.</li>
+      <li><strong>You own all of it.</strong> The site, the content, the domain, the data. Hand-built and fast, exportable, yours to take anywhere. No platform lock-in and no monthly rent on a site you already paid to build.</li>
+      <li><strong>Straight answers.</strong> If you don't need something, I'll tell you, instead of selling you a plan.</li>
+    </ul>
   </section>
 
   <section class="home-contact">
     <h2>Let's talk</h2>
-    <p>Do you have a website that's annoying to edit and painfully slow? Do you need one built from scratch? Not even sure where to start? Hit me up! If tell me what you're trying to do, I'll do my best to help you figure out the rest. And if you just want to collaborate on something cool or weird, or trade notes on any of this -- <a href="mailto:laura@longgone.dev">get in touch.</a></p>
+    <p>Tell me your site URL and what's going on, whether that's an active hack, a site that's gotten slow and risky to touch, a migration off a platform you can't move away from, or ongoing care. I'll give you a straight read on whether I can help and what it would cost, usually within a day. If it's an active hack, put that in the subject line and I'll look fast. <a href="mailto:laura@longgone.dev" data-umami-event="contact-click">laura@longgone.dev</a>.</p>
   </section>
 {{ end }}

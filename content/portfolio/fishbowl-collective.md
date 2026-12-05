@@ -7,7 +7,6 @@ status: "ongoing"
 category: "Static Site & Self-Hosting"
 location: "Shared-housing co-op"
 tech_stack: "Hugo, HTML, CSS, Zeffy, VPS/nginx"
-live_url: "https://fishbowlcollective.org/"
 start_date: "Jun 2026"
 ---
 

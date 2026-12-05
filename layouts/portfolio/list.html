@@ -3,7 +3,7 @@
   {{ .Content }}
 
   {{ $labels := dict "ongoing" "Ongoing" "completed" "Completed" "dormant" "Dormant" }}
-  {{ $order := slice "ongoing" "completed" "dormant" }}
+  {{ $order := slice "ongoing" "completed" }}
 
   <ul class="status-key">
     {{ range $order }}
@@ -12,8 +12,9 @@
   </ul>
 
   {{ $groups := slice
-    (dict "key" "personal" "heading" "Personal Work")
     (dict "key" "client"   "heading" "Client Work")
+    (dict "key" "sample"   "heading" "Sample Redesigns")
+    (dict "key" "personal" "heading" "Personal & Community Projects")
   }}
 
   {{ range $groups }}
@@ -23,7 +24,7 @@
       <section class="project-group">
         <h2>{{ $g.heading }}</h2>
         <ul class="project-list">
-          {{ range .ByWeight }}
+          {{ range (where .ByWeight "Params.status" "!=" "dormant") }}
           {{ $p := . }}
           <li>
             <div class="project-title-row">
