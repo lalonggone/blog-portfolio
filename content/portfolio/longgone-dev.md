@@ -7,7 +7,7 @@ status: "ongoing"
 category: "Static Site (Hugo)"
 location: "Personal Project"
 tech_stack: "Hugo, Go Templates, CSS, nginx"
-live_url: "https://laura.longgone.dev/"
+live_url: "https://longgone.dev/"
 start_date: "2026"
 ---
 

@@ -1,4 +1,4 @@
-baseURL = "https://laura.longgone.dev/"
+baseURL = "https://longgone.dev/"
 locale = "en-us"
 title = "longgone.dev"
 # Show draft posts locally with: hugo server -D
