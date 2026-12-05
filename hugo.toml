@@ -1,11 +1,13 @@
 baseURL = "https://longgone.dev/"
 locale = "en-us"
 title = "longgone.dev"
+enableRobotsTXT = true
 # Show draft posts locally with: hugo server -D
 
 [params]
   description = "Independent WordPress security, site care, and managed hosting. One person who knows your site, reads the logs, and answers fast."
   author = "Laura"
+  homeTitle = "WordPress Security, Site Care & Managed Hosting"
 
 # Umami analytics (self-hosted, cookieless). Only fires on a real "hugo" build, never during local preview.
 [params.umami]

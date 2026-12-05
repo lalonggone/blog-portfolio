@@ -3,8 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
-  {{ with .Site.Params.description }}<meta name="description" content="{{ $.Description | default . }}">{{ end }}
+  {{ $title := printf "%s · %s" .Title .Site.Title }}
+  {{ if .IsHome }}{{ $title = printf "%s · %s" (.Site.Params.homeTitle | default .Site.Title) .Site.Title }}{{ end }}
+  {{ $desc := .Site.Params.description }}
+  {{ if not .IsHome }}{{ $desc = .Description | default (.Summary | plainify | htmlUnescape | truncate 155) | default $desc }}{{ end }}
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:type" content="{{ if eq .Section "posts" }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ "og-default.png" | absURL }}">
+  <meta name="twitter:card" content="summary">
+  {{ if .IsHome }}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL | jsonify | safeJS }}</script>
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ProfessionalService" "name" .Site.Title "url" .Site.BaseURL "email" "laura@longgone.dev" "description" .Site.Params.description | jsonify | safeJS }}</script>
+  {{ end }}
   {{ range .AlternativeOutputFormats }}<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $.Site.Title }}">{{ end }}
   {{ with resources.Get "css/main.css" }}
     {{ $css := . | fingerprint }}
